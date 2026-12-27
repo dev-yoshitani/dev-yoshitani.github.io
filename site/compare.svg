@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 350" width="520" height="350">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#8376c2"/>
+    </pattern>
+    <path id="star" d="M0-13Q2-1 11 0 2 1 0 13-2 1-11 0-2-1 0-13Z"/>
+    <path id="sheet" d="M0 0h152l39 39v197H0z"/>
+    <g id="paper">
+      <use href="#sheet" x="7" y="9" fill="#20233b"/>
+      <use href="#sheet" fill="#fffdf2"/>
+      <path d="M152 0v39h39" fill="#e8e4fa"/>
+      <path d="M24 33h60" stroke-width="10"/>
+      <path d="M24 65h144M24 80h110M24 153h140M24 170h105M24 187h139M24 204h80" stroke="#9093a9" stroke-width="5"/>
+    </g>
+  </defs>
+  <path fill="#bab0f9" d="M0 0h520v350H0z"/>
+  <circle fill="url(#dots)" cx="24" cy="265" r="131"/>
+  <circle fill="url(#dots)" cx="473" cy="11" r="126"/>
+  <g fill="#20233b">
+    <use href="#star" x="51" y="66"/><use href="#star" x="202" y="30"/>
+    <use href="#star" x="472" y="123"/><use href="#star" x="339" y="302"/>
+    <circle cx="227" cy="317" r="3"/><circle cx="450" cy="65" r="3"/><circle cx="38" cy="182" r="3"/>
+  </g>
+  <g fill="none" stroke="#20233b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(58 85) rotate(-10)">
+      <use href="#paper"/>
+      <path d="M24 115h119" stroke="#a5e3bd" stroke-width="33" stroke-linecap="square"/>
+      <text x="19" y="125" fill="#20233b" stroke="none" font-family="Arial, sans-serif" font-weight="bold" font-size="30">36.2 V</text>
+      <path d="M22 235h161"/>
+    </g>
+    <g transform="translate(242 34) rotate(7)">
+      <use href="#paper"/>
+      <path d="M25 114h129" stroke="#ffa68f" stroke-width="33"/>
+    </g>
+    <path d="M385 203l32 34-17 17-35-34z" fill="#ded8f6"/>
+    <g transform="translate(403 238) rotate(-43)">
+      <rect x="-17" y="-5" width="38" height="101" rx="16" fill="#20233b"/>
+      <rect x="-18" y="-8" width="34" height="97" rx="14" fill="#fa643c"/>
+      <path d="M-7 8v55" stroke="#ffc69b" stroke-width="4"/>
+    </g>
+    <circle cx="328" cy="161" r="86" fill="#20233b"/>
+    <circle cx="325" cy="157" r="86" fill="#8b81ce"/>
+    <circle cx="325" cy="157" r="72" fill="#fffdf2"/>
+    <path d="M295 113h60m-77 13h85m-84 64h93m-83 13h48" stroke="#b3b7c8" stroke-width="5"/>
+    <path d="M268 140h114v40H268z" stroke="none" fill="#ffae98"/>
+    <text x="273" y="172" fill="#20233b" stroke="none" font-family="Arial, sans-serif" font-weight="bold" font-size="36">32.6 V</text>
+    <path d="M272 182q43-6 84 0" stroke="#e64a29" stroke-width="4"/>
+    <path d="M253 130q10-27 40-43" stroke="#fff" stroke-width="4"/>
+    <path d="M448 168l24-1m-33-19 16-10m-11 50 16 9"/>
+    <path d="M101 51q34-22 64-7m-12-16 13 17-20 6" stroke-width="4"/>
+  </g>
+</svg>

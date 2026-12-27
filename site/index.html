@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>つくったもの | dev-yoshitani</title>
+  <meta name="description" content="録画をPDFにまとめる、推敲前後の数値や引用を比べる、奨学金の申請文を見直す。dev-yoshitani の3つのプロジェクトを、ブラウザで試せます。">
+  <meta name="theme-color" content="#faf9f4">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="つくったもの | dev-yoshitani">
+  <meta property="og:description" content="録画を見返すとき、文章を書いたり直したりするときに使う、3つのツール。">
+  <meta property="og:url" content="https://dev-yoshitani.github.io/">
+  <meta property="og:image" content="https://dev-yoshitani.github.io/preview.png">
+  <meta property="og:image:alt" content="アンテナと衛星、原稿と虫眼鏡、花と赤鉛筆を描いた3作品のイラスト">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://dev-yoshitani.github.io/">
+  <link rel="icon" href="orbit.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    const lang = new URLSearchParams(location.search).get('lang');
+    const english = lang === 'en' || (lang !== 'ja' && !navigator.language.toLowerCase().startsWith('ja'));
+    if (english) {
+      document.documentElement.lang = 'en';
+      document.title = 'Projects | dev-yoshitani';
+    }
+    document.documentElement.classList.add('interactive');
+  </script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="brand"><img src="orbit.svg" width="46" height="46" alt="">dev-yoshitani</div>
+    <nav aria-label="Language &amp; GitHub">
+      <div class="languages">
+        <a href="?lang=ja" hreflang="ja" lang="ja" aria-label="日本語">JA</a>
+        <a href="?lang=en" hreflang="en" lang="en" aria-label="English">EN</a>
+      </div>
+      <a class="external" href="https://github.com/dev-yoshitani">GitHub<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <div class="intro">
+      <h1><span class="ja">つくったもの</span><span class="en" lang="en">Projects</span></h1>
+      <p class="ja">録画を見返したり、文章を推敲したり。<wbr>どれもブラウザで見本を試せます。</p>
+      <p class="en" lang="en">Review recordings and revise drafts. Try all three examples in your browser.</p>
+    </div>
+    <ul class="projects">
+      <li>
+        <a class="project" href="https://dev-yoshitani.github.io/gemini-video-analyzer/">
+          <div class="print"><img src="signal.svg" width="520" height="350" alt=""></div>
+          <h2 lang="en">Gemini Video Analyzer</h2>
+          <p class="ja">講義や会議の録画から大事な場面を選び、文字起こしと一緒にPDFにまとめます。</p>
+          <p class="en" lang="en">A Windows app that pairs key frames from a lecture or meeting with the transcript in one PDF.</p>
+          <span class="cta"><span class="ja">講義から選んだ10枚を見る</span><span class="en" lang="en">See the 10 selected frames</span><svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="project" href="https://dev-yoshitani.github.io/agent-core/">
+          <div class="print"><img src="compare.svg" width="520" height="350" alt=""></div>
+          <h2 lang="en">Agent Core</h2>
+          <p class="ja">推敲前後の原稿を比べて、変わった数値や消えた引用、推測が断定になった箇所を探します。</p>
+          <p class="en" lang="en">Compare two drafts to spot changed numbers, missing citations and claims that became more certain.</p>
+          <span class="cta"><span class="ja">原稿を比べる</span><span class="en" lang="en">Compare drafts <small>JA</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+      </li>
+      <li>
+        <a class="project" href="https://dev-yoshitani.github.io/scholarship-writing-workflow/">
+          <div class="print"><img src="draft.svg" width="520" height="350" alt=""></div>
+          <h2 lang="en">Scholarship Writing Workflow</h2>
+          <p class="ja">奨学金の申請文や小論文に、自分の経験が表れているか。園芸部の例文で確かめます。</p>
+          <p class="en" lang="en">Would your scholarship essay still work if you changed the club’s name? Try the swap on a sample draft.</p>
+          <span class="cta"><span class="ja">例文の名前を入れ替える</span><span class="en" lang="en">Try the name swap <small>JA</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+      </li>
+    </ul>
+  </main>
+  <footer>
+    <span>© dev-yoshitani</span>
+    <a class="external" href="https://github.com/dev-yoshitani/dev-yoshitani.github.io"><span class="ja">このサイトのソース</span><span class="en" lang="en">Site source</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+  <script>
+    const active = document.documentElement.lang;
+    document.querySelector('[hreflang="' + active + '"]').setAttribute('aria-current', 'page');
+    document.querySelector('.project').search = '?lang=' + active;
+  </script>
+</body>
+</html>

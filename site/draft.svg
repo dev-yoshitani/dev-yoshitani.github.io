@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 350" width="520" height="350">
+  <defs>
+    <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse">
+      <path d="M19 0H0v19" fill="none" stroke="#72b59c" stroke-width="2"/>
+    </pattern>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.15" fill="#357e67"/>
+    </pattern>
+    <path id="star" d="M0-13Q2-1 11 0 2 1 0 13-2 1-11 0-2-1 0-13Z"/>
+    <path id="petal" d="M-14-10Q-34-51 0-51T14-10" fill="#ff653f" stroke-width="4"/>
+  </defs>
+  <path fill="#92d3b5" d="M0 0h520v350H0z"/>
+  <path d="M0 95q66 9 80 82T0 260Zm314 255q38-87 110-92t96-54v146Z" fill="url(#dots)"/>
+  <circle cx="340" cy="157" r="130" fill="#bceacf"/>
+  <g fill="#152e30">
+    <use href="#star" x="50" y="68"/><use href="#star" x="455" y="108"/>
+    <use href="#star" x="259" y="303"/><use href="#star" x="212" y="37"/>
+    <circle cx="337" cy="23" r="3"/><circle cx="472" cy="219" r="3"/>
+    <ellipse cx="153" cy="286" rx="121" ry="10" opacity=".25"/>
+  </g>
+  <g fill="#fffbed" stroke="#152e30" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(237 38) rotate(9)">
+      <rect x="7" y="9" width="190" height="231" rx="4" fill="#152e30"/>
+      <rect width="190" height="231" rx="4"/>
+      <path d="M19 19h152v190H19Z" fill="url(#grid)" stroke="#72b59c" stroke-width="2"/>
+      <g fill="#193235" stroke="none" font-size="16" font-family="Yu Mincho, Hiragino Mincho ProN, serif" text-anchor="middle" font-weight="bold">
+        <text x="161" y="53"><tspan x="161">園</tspan><tspan x="161" dy="19">芸</tspan><tspan x="161" dy="19">部</tspan><tspan x="161" dy="19">の</tspan><tspan x="161" dy="19">温</tspan><tspan x="161" dy="19">室</tspan><tspan x="161" dy="19">で</tspan><tspan x="161" dy="19">は</tspan></text>
+      </g>
+      <path d="M126 26v145m-22-145v80m-19-79v164M66 26v142M47 26v55" stroke="#7f968c" stroke-width="6"/>
+      <path d="M162 33c-19-4-20 68-4 68 19 1 23-68 4-68ZM137 35v69" stroke="#ec4c32" stroke-width="3.5" fill="none"/>
+    </g>
+    <path d="M143 212Q158 131 125 82" fill="none" stroke-width="7"/>
+    <path d="M147 186Q63 195 49 114q73-3 98 72Z" fill="#237c5d"/>
+    <path d="M144 154q4-68 75-70-4 63-75 70Z" fill="#388963"/>
+    <path d="m144 186-65-49m65 17 49-47" fill="none" stroke-width="4"/>
+    <g transform="translate(121 79) rotate(-10)">
+      <use href="#petal"/><use href="#petal" transform="rotate(60)"/>
+      <use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/>
+      <use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/>
+      <circle r="20" fill="#ffd251"/>
+    </g>
+    <path d="m80 209 19 75h94l20-75Z" fill="#ffbd44"/>
+    <path d="M92 217h116l-3 13H94Z" fill="#dd7425" stroke="none"/>
+    <path d="M73 190h145a6 6 0 0 1 6 6v19H67v-19a6 6 0 0 1 6-6Z" fill="#ffce55"/>
+    <path d="m107 241 6 28" fill="none" stroke="#fff1b3"/>
+    <g transform="translate(326 295) rotate(37)">
+      <path d="m0 0-16-43v-162q0-9 8-9H8q8 0 8 9v162Z" fill="#ff653f"/>
+      <path d="M-16-43Q-9-57-1-43q9-14 17 0L0 0Z" fill="#ffdc9e"/>
+      <path d="M0-15V-2M-2-50v-131" stroke-width="4"/>
+      <path d="M-16-193h32v14h-32Z"/>
+    </g>
+    <path d="M316 300q-37-13-24-31 10-11 8 8 0 21-19 27" fill="none" stroke="#df432b" stroke-width="4"/>
+  </g>
+</svg>
