@@ -2,7 +2,7 @@
 
 A small, bilingual index of three projects. The illustrations, styles and fonts are served with the page. There are no third-party requests or tracking scripts.
 
-- [MedLink-LEO](https://dev-yoshitani.github.io/medlink-leo-demo/) — compare three routing strategies across 72 simulated satellite link scenarios.
+- [Leo](https://dev-yoshitani.github.io/leo-flight/) — build a rocket and fly a satellite in a 3D browser game. [Illustrated guide (Japanese)](https://dev-yoshitani.github.io/leo-flight/遊び方.html).
 - [Gemini Video Analyzer](https://dev-yoshitani.github.io/gemini-video-analyzer/) — see which frames were selected from a sample lecture.
 - [Agent Core](https://dev-yoshitani.github.io/agent-core/) — compare drafts for changes to numbers, citations and claims.
 
