@@ -2,9 +2,10 @@
 
 A small, bilingual index of three projects. The illustrations, styles and fonts are served with the page. There are no third-party requests or tracking scripts.
 
+- [MedLink-LEO](https://dev-yoshitani.github.io/medlink-leo-demo/) — compare three routing strategies across 72 simulated satellite link scenarios.
 - [Gemini Video Analyzer](https://dev-yoshitani.github.io/gemini-video-analyzer/) — see which frames were selected from a sample lecture.
 - [Agent Core](https://dev-yoshitani.github.io/agent-core/) — compare drafts for changes to numbers, citations and claims.
-- [Scholarship Writing Workflow](https://dev-yoshitani.github.io/scholarship-writing-workflow/) — test whether an example could describe someone else just as well.
+
 
 Open [site/index.html](site/index.html) directly to preview the site. Use `?lang=ja` or `?lang=en` to choose the language. The links work without JavaScript in Japanese.
 

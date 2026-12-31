@@ -8,7 +8,7 @@ import unittest
 
 SITE = Path(__file__).resolve().parents[1] / "site"
 ROOT = "https://dev-yoshitani.github.io/"
-PROJECTS = ["gemini-video-analyzer", "agent-core", "scholarship-writing-workflow"]
+PROJECTS = ["medlink-leo-demo", "gemini-video-analyzer", "agent-core"]
 
 
 class Elements(HTMLParser):
