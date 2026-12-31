@@ -30,8 +30,13 @@ class ProjectPage(unittest.TestCase):
         self.page = Elements()
 
     def test_all_three_projects_are_direct_links(self):
-        links = [a["href"] for a in self.page.get("a") if a.get("class") == "project"]
+        links = [a["href"] for a in self.page.get("a") if a.get("class") in {"project", "cta play"}]
         self.assertEqual(links, [ROOT + project + "/" for project in PROJECTS])
+
+    def test_leo_introduction_follows_language_choice(self):
+        links = [a["href"] for a in self.page.get("a") if "data-localized" in a]
+        self.assertIn(ROOT + "leo-flight/about/", links)
+        self.assertNotIn(ROOT + "leo-flight/", links)
 
     def test_language_links(self):
         choices = {a["hreflang"]: a["href"] for a in self.page.get("a") if "hreflang" in a}
